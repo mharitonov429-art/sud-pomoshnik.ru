@@ -18,4 +18,6 @@ answer: Объясняю простыми словами, что делать, �
 ## Заочное решение и приставы
 
 - [Заочное решение: что это и как его отменить](/stati/zaochnoe-reshenie/)
+- [Образец заявления об отмене заочного решения](/stati/zaochnoe-reshenie/obrazec-zayavleniya/)
+- [Не получал повестку: как отменить заочное решение](/stati/zaochnoe-reshenie/ne-poluchil-povestku/)
 - [Судебные приставы: права должника простыми словами](/stati/sudebnye-pristavy/)
