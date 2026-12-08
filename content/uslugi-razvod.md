@@ -7,7 +7,7 @@ type: service
 card: Исковое заявление о расторжении брака
 lastmod: 2026-11-18
 checked: 2026-11-18
-related: /rajony/duvanskij/, /kalkulyatory/kakoj-sud/, /ceny/, /oferta/
+related: /stati/razvod/zags-ili-sud/, /rajony/duvanskij/, /kalkulyatory/kakoj-sud/, /ceny/, /oferta/
 answer: Подготовлю исковое заявление о расторжении брака. Стоимость — 5 000 ₽. Государственная пошлина за иск — 5 000 ₽ — оплачивается отдельно. Иск подаётся мировому судье, если нет спора о детях, иначе в районный суд.
 ---
 ## Когда развод идёт через суд

@@ -15,9 +15,20 @@ answer: Объясняю простыми словами, что делать, �
 
 Справочные материалы без обещаний результата: [Банкротство граждан](/stati/bankrotstvo/).
 
-## Заочное решение и приставы
+## Приставы
+
+- [Судебные приставы: права должника простыми словами](/stati/sudebnye-pristavy/)
+- [Как узнать о долгах у приставов](/stati/sudebnye-pristavy/kak-uznat-o-dolgah/)
+- [Арест счёта приставами: что делать](/stati/sudebnye-pristavy/arest-scheta/)
+- [Прожиточный минимум у приставов](/stati/sudebnye-pristavy/prozhitochnyj-minimum/)
+
+## Развод и местные справочники
+
+- [Развод: ЗАГС или суд](/stati/razvod/zags-ili-sud/)
+- [Куда обращаться в Месягутово](/rajony/duvanskij/kuda-obrashchatsya/)
+
+## Заочное решение
 
 - [Заочное решение: что это и как его отменить](/stati/zaochnoe-reshenie/)
 - [Образец заявления об отмене заочного решения](/stati/zaochnoe-reshenie/obrazec-zayavleniya/)
 - [Не получал повестку: как отменить заочное решение](/stati/zaochnoe-reshenie/ne-poluchil-povestku/)
-- [Судебные приставы: права должника простыми словами](/stati/sudebnye-pristavy/)

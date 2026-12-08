@@ -7,7 +7,7 @@ type: article
 crumb: Судебные приставы
 lastmod: 2026-11-18
 checked: 2026-11-18
-related: /uslugi/obrashcheniya-k-pristavam/, /stati/sudebnyj-prikaz/propustil-srok/
+related: /uslugi/obrashcheniya-k-pristavam/, /stati/sudebnye-pristavy/kak-uznat-o-dolgah/, /stati/sudebnye-pristavy/arest-scheta/, /stati/sudebnye-pristavy/prozhitochnyj-minimum/, /stati/sudebnyj-prikaz/propustil-srok/
 answer: Судебные приставы принудительно исполняют судебные акты. Должник вправе знакомиться с материалами исполнительного производства, подавать заявления и ходатайства, обжаловать действия пристава, а гражданин может просить сохранять доходы в размере прожиточного минимума.
 ---
 ## Как узнать об исполнительном производстве

@@ -7,7 +7,7 @@ type: service
 card: Жалобы и заявления приставам, прожиточный минимум
 lastmod: 2026-11-18
 checked: 2026-11-18
-related: /stati/sudebnye-pristavy/, /ceny/
+related: /stati/sudebnye-pristavy/, /stati/sudebnye-pristavy/kak-uznat-o-dolgah/, /stati/sudebnye-pristavy/arest-scheta/, /stati/sudebnye-pristavy/prozhitochnyj-minimum/, /ceny/
 answer: Подготовлю письменное обращение к судебному приставу-исполнителю: заявление, ходатайство, жалобу на действия или заявление о сохранении доходов в размере прожиточного минимума. Какой документ нужен именно вам, зависит от ситуации.
 ---
 ## Когда нужна помощь

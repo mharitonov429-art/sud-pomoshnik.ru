@@ -8,6 +8,7 @@ const R = path.dirname(fileURLToPath(import.meta.url));
 const rd = p => fs.readFileSync(path.join(R, p), 'utf8').replace(/\r\n/g, '\n');
 const site = JSON.parse(rd('data/site.json'));
 const D = JSON.parse(rd('data/courts.json'));
+const IMG = JSON.parse(rd('data/images.json'));
 const CSS = rd('src/style.css');
 const OUT = path.join(R, 'dist');
 const TODAY = process.env.BUILD_DATE || new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10);
@@ -28,7 +29,14 @@ function md(src) {
   for (const b of src.trim().split(/\n\s*\n/)) {
     const t = b.trim(), L = t.split('\n');
     if (/^\{\{[\w-]+\}\}$/.test(t)) { out.push(t); continue; }
-    const im = t.match(/^!\[(.+)\]\(img:([\w-]+)\)$/); if (im) { out.push(`<p><img class="pic" src="/img/${im[2]}-1080.webp" srcset="/img/${im[2]}-540.webp 540w, /img/${im[2]}-1080.webp 1080w" sizes="(max-width: 600px) 100vw, 540px" width="540" height="540" alt="${esc(im[1])}" loading="lazy" decoding="async"></p>`); continue; }
+    const im = t.match(/^!\[(.+)\]\(img:([\w-]+)\)$/);
+    if (im) {
+      const mi = IMG[im[2]]; if (!mi) throw new Error('нет картинки в data/images.json: ' + im[2]);
+      const [alt, cap] = im[1].split(' | ');
+      const big = mi.s[mi.s.length - 1];
+      out.push(`<figure class="fig"><img class="pic${mi.wide ? ' wide' : ''}" src="/img/${im[2]}-${big}.webp" srcset="${mi.s.map(w => `/img/${im[2]}-${w}.webp ${w}w`).join(', ')}" sizes="${mi.wide ? '(max-width: 860px) 100vw, 820px' : '(max-width: 600px) 100vw, 540px'}" width="${mi.w}" height="${mi.h}" alt="${esc(alt)}" loading="lazy" decoding="async">${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`);
+      continue;
+    }
     const pm = t.match(/^@@PRE(\d+)@@$/); if (pm) { out.push(`<pre>${esc(pre[+pm[1]])}</pre>`); continue; }
     if (t.startsWith('## ')) { inFaq = /Частые вопросы/.test(t); out.push(`<h2>${inline(t.slice(3))}</h2>`); continue; }
     if (t.startsWith('### ')) { out.push(`<h3>${inline(t.slice(4))}</h3>`); if (inFaq) faq.push({ q: plain(t.slice(4)), a: '' }); continue; }

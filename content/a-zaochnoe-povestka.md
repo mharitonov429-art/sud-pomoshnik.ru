@@ -7,7 +7,7 @@ type: article
 crumb: Не получил повестку
 lastmod: 2026-12-07
 checked: 2026-12-07
-related: /uslugi/otmena-zaochnogo-resheniya/, /stati/zaochnoe-reshenie/, /stati/zaochnoe-reshenie/obrazec-zayavleniya/, /kalkulyatory/srok-vozrazhenij/
+related: /uslugi/otmena-zaochnogo-resheniya/, /rajony/duvanskij/kuda-obrashchatsya/, /stati/zaochnoe-reshenie/, /stati/zaochnoe-reshenie/obrazec-zayavleniya/, /kalkulyatory/srok-vozrazhenij/
 answer: Если вы не получали повестку, заочное решение можно попытаться отменить: подайте в тот же суд заявление в течение 7 рабочих дней со дня вручения копии решения (ст. 237 ГПК РФ). Суд отменяет решение, если вы докажете две вещи сразу: вы не явились по уважительной причине, например, не получили извещение, и у вас есть доказательства, которые могут повлиять на решение (ст. 242 ГПК РФ). Одной ссылки на неполученное письмо мало.
 ---
 ## Как узнать, что вынесено заочное решение

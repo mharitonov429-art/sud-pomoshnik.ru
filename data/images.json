@@ -1,0 +1,83 @@
+{
+ "prikaz": {
+  "w": 1080,
+  "h": 1080,
+  "s": [
+   540,
+   1080
+  ],
+  "wide": false
+ },
+ "zaochnoe": {
+  "w": 1080,
+  "h": 1080,
+  "s": [
+   540,
+   1080
+  ],
+  "wide": false
+ },
+ "konsultaciya": {
+  "w": 1080,
+  "h": 1080,
+  "s": [
+   540,
+   1080
+  ],
+  "wide": false
+ },
+ "advokaty-usova-14": {
+  "w": 1280,
+  "h": 576,
+  "s": [
+   640,
+   1280
+  ],
+  "wide": true
+ },
+ "mirovoj-sud-1-2": {
+  "w": 1280,
+  "h": 576,
+  "s": [
+   640,
+   1280
+  ],
+  "wide": true
+ },
+ "zags-mesyagutovo": {
+  "w": 1280,
+  "h": 576,
+  "s": [
+   640,
+   1280
+  ],
+  "wide": true
+ },
+ "voenkomat-mesyagutovo": {
+  "w": 1280,
+  "h": 576,
+  "s": [
+   640,
+   1280
+  ],
+  "wide": true
+ },
+ "ospi-oktyabrskij": {
+  "w": 1280,
+  "h": 576,
+  "s": [
+   640,
+   1280
+  ],
+  "wide": true
+ },
+ "psp-mesyagutovo": {
+  "w": 1280,
+  "h": 576,
+  "s": [
+   640,
+   1280
+  ],
+  "wide": true
+ }
+}
