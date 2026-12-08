@@ -7,7 +7,7 @@ type: article
 crumb: Арест счёта
 lastmod: 2026-12-07
 checked: 2026-12-07
-related: /uslugi/obrashcheniya-k-pristavam/, /stati/sudebnye-pristavy/, /stati/sudebnye-pristavy/prozhitochnyj-minimum/, /stati/sudebnye-pristavy/kak-uznat-o-dolgah/
+related: /stati/dolgi/indeksaciya-posle-pogasheniya-kredita/, /uslugi/obrashcheniya-k-pristavam/, /stati/sudebnye-pristavy/, /stati/sudebnye-pristavy/prozhitochnyj-minimum/, /stati/sudebnye-pristavy/kak-uznat-o-dolgah/
 answer: Арест счёта запрещает распоряжаться деньгами на нём и часто идёт вместе со списанием по исполнительному производству. Что делать: узнать номер производства и основание, подать приставу или в банк заявление о сохранении прожиточного минимума (в 2026 году 20 644 ₽ в месяц, ч. 5.1 ст. 99 закона № 229-ФЗ) и проверить, не защищены ли поступления на счёт. Неправомерные действия пристава можно обжаловать в течение 10 дней со дня, когда вы о них узнали (ст. 122 закона № 229-ФЗ).
 ---
 ## Арест и списание: в чём разница
