@@ -15,6 +15,12 @@ answer: Объясняю простыми словами, что делать, �
 
 Справочные материалы без обещаний результата: [Банкротство граждан](/stati/bankrotstvo/).
 
+## Приказ: типовые случаи
+
+- [Судебный приказ по долгам ЖКХ](/stati/sudebnyj-prikaz/prikaz-po-zhkh/)
+- [Судебный приказ от банка или МФО](/stati/sudebnyj-prikaz/prikaz-bank-mfo/)
+- [Судебный приказ на чужой долг](/stati/sudebnyj-prikaz/prikaz-na-chuzhoj-dolg/)
+
 ## Долги и индексация
 
 - [Банк подал на индексацию после погашения кредита](/stati/dolgi/indeksaciya-posle-pogasheniya-kredita/)
@@ -25,6 +31,9 @@ answer: Объясняю простыми словами, что делать, �
 - [Как узнать о долгах у приставов](/stati/sudebnye-pristavy/kak-uznat-o-dolgah/)
 - [Арест счёта приставами: что делать](/stati/sudebnye-pristavy/arest-scheta/)
 - [Прожиточный минимум у приставов](/stati/sudebnye-pristavy/prozhitochnyj-minimum/)
+- [Удержания из зарплаты и пенсии](/stati/sudebnye-pristavy/uderzhaniya-iz-zarplaty-i-pensii/)
+- [Жалоба на судебного пристава](/stati/sudebnye-pristavy/zhaloba-na-pristava/)
+- [Запрет на выезд за границу за долги](/stati/sudebnye-pristavy/zapret-na-vyezd/)
 
 ## Развод и местные справочники
 
@@ -36,3 +45,5 @@ answer: Объясняю простыми словами, что делать, �
 - [Заочное решение: что это и как его отменить](/stati/zaochnoe-reshenie/)
 - [Образец заявления об отмене заочного решения](/stati/zaochnoe-reshenie/obrazec-zayavleniya/)
 - [Не получал повестку: как отменить заочное решение](/stati/zaochnoe-reshenie/ne-poluchil-povestku/)
+- [Заочное решение отменено: что дальше](/stati/zaochnoe-reshenie/otmeneno-chto-dalshe/)
+- [Апелляция на заочное решение](/stati/zaochnoe-reshenie/apellyaciya/)

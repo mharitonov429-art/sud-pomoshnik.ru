@@ -7,7 +7,7 @@ type: article
 crumb: Что делать, если пришёл приказ
 lastmod: 2026-11-18
 checked: 2026-11-18
-related: /uslugi/otmena-sudebnogo-prikaza/, /stati/sudebnyj-prikaz/srok-vozrazhenij/, /stati/sudebnyj-prikaz/propustil-srok/, /stati/sudebnyj-prikaz/obrazec-vozrazhenij/, /sudy/
+related: /stati/sudebnyj-prikaz/prikaz-po-zhkh/, /stati/sudebnyj-prikaz/prikaz-bank-mfo/, /stati/sudebnyj-prikaz/prikaz-na-chuzhoj-dolg/, /uslugi/otmena-sudebnogo-prikaza/, /stati/sudebnyj-prikaz/srok-vozrazhenij/, /stati/sudebnyj-prikaz/propustil-srok/, /stati/sudebnyj-prikaz/obrazec-vozrazhenij/, /sudy/
 answer: Получив судебный приказ, вы можете в течение 10 рабочих дней со дня получения его копии подать возражения мировому судье, который вынес приказ. Достаточно написать, что вы не согласны с приказом: причины и доказательства приводить не нужно. Если возражения придут вовремя, судья отменит приказ, а взыскатель сможет обратиться с иском.
 ---
 ## Что такое судебный приказ

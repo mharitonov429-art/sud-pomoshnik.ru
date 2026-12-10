@@ -36,6 +36,15 @@
 - [Индексация долга банком после погашения кредита](https://sud-pomoshnik.ru/stati/dolgi/indeksaciya-posle-pogasheniya-kredita/)
 - [Развод: ЗАГС или суд](https://sud-pomoshnik.ru/stati/razvod/zags-ili-sud/)
 
+- [Судебный приказ по долгам ЖКХ](https://sud-pomoshnik.ru/stati/sudebnyj-prikaz/prikaz-po-zhkh/)
+- [Судебный приказ от банка или МФО](https://sud-pomoshnik.ru/stati/sudebnyj-prikaz/prikaz-bank-mfo/)
+- [Судебный приказ на чужой долг](https://sud-pomoshnik.ru/stati/sudebnyj-prikaz/prikaz-na-chuzhoj-dolg/)
+- [Удержания из зарплаты и пенсии](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/uderzhaniya-iz-zarplaty-i-pensii/)
+- [Жалоба на судебного пристава](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/zhaloba-na-pristava/)
+- [Запрет на выезд за границу за долги](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/zapret-na-vyezd/)
+- [Заочное решение отменено: что дальше](https://sud-pomoshnik.ru/stati/zaochnoe-reshenie/otmeneno-chto-dalshe/)
+- [Апелляция на заочное решение](https://sud-pomoshnik.ru/stati/zaochnoe-reshenie/apellyaciya/)
+
 ## Сервисы
 - [Калькулятор срока возражений](https://sud-pomoshnik.ru/kalkulyatory/srok-vozrazhenij/)
 - [Какой суд мне нужен](https://sud-pomoshnik.ru/kalkulyatory/kakoj-sud/)

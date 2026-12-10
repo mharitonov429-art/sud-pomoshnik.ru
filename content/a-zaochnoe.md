@@ -7,7 +7,7 @@ type: article
 crumb: Заочное решение
 lastmod: 2026-12-07
 checked: 2026-12-07
-related: /uslugi/otmena-zaochnogo-resheniya/, /stati/zaochnoe-reshenie/obrazec-zayavleniya/, /stati/zaochnoe-reshenie/ne-poluchil-povestku/, /stati/sudebnyj-prikaz/otmenen-dolg-ostayotsya/
+related: /stati/zaochnoe-reshenie/otmeneno-chto-dalshe/, /stati/zaochnoe-reshenie/apellyaciya/, /uslugi/otmena-zaochnogo-resheniya/, /stati/zaochnoe-reshenie/obrazec-zayavleniya/, /stati/zaochnoe-reshenie/ne-poluchil-povestku/, /stati/sudebnyj-prikaz/otmenen-dolg-ostayotsya/
 answer: Заочное решение суд выносит в отсутствие ответчика, если он не пришёл в заседание и не сообщил об уважительных причинах неявки, а истец согласен на такой порядок. Ответчик вправе в течение 7 рабочих дней со дня вручения копии решения подать в этот же суд заявление об его отмене.
 ---
 ## Как понять, что решение заочное
