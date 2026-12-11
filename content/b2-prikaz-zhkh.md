@@ -7,7 +7,7 @@ type: article
 crumb: Приказ по ЖКХ
 lastmod: 2026-12-08
 checked: 2026-12-08
-related: /uslugi/otmena-sudebnogo-prikaza/, /stati/sudebnyj-prikaz/chto-delat-esli-prishel/, /stati/sudebnyj-prikaz/obrazec-vozrazhenij/, /kalkulyatory/srok-vozrazhenij/, /rajony/duvanskij/kuda-obrashchatsya/
+related: /stati/zhkh/tko-lishnie-nachisleniya/, /uslugi/otmena-sudebnogo-prikaza/, /stati/sudebnyj-prikaz/chto-delat-esli-prishel/, /stati/sudebnyj-prikaz/obrazec-vozrazhenij/, /kalkulyatory/srok-vozrazhenij/, /rajony/duvanskij/kuda-obrashchatsya/
 answer: Судебный приказ по долгу за коммунальные услуги отменяется возражениями, которые подаются мировому судье в течение 10 рабочих дней со дня получения копии (ст. 128–129 ГПК РФ). Причины указывать не нужно. Срок исковой давности по ЖКХ — 3 года, он считается отдельно по каждому ежемесячному платежу, но суд применяет его только по заявлению должника (ст. 199 ГК РФ). Поэтому заявите о пропуске давности и сверьте период, пени и расчёт.
 ---
 ## Что проверить в приказе по ЖКХ
