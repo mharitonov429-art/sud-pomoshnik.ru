@@ -7,7 +7,7 @@ type: article
 crumb: ЗАГС или суд
 lastmod: 2026-12-07
 checked: 2026-12-07
-related: /uslugi/isk-o-razvode/, /rajony/duvanskij/kuda-obrashchatsya/, /rajony/duvanskij/, /kalkulyatory/kakoj-sud/
+related: /stati/semya/ustanovlenie-otcovstva-cherez-sud/, /uslugi/isk-o-razvode/, /rajony/duvanskij/kuda-obrashchatsya/, /rajony/duvanskij/, /kalkulyatory/kakoj-sud/
 answer: Развестись без суда можно через ЗАГС, если оба супруга согласны и у вас нет общих несовершеннолетних детей: брак расторгают по истечении месяца со дня подачи заявления (ст. 19 СК РФ). В суд идут, если есть общие несовершеннолетние дети или один из супругов возражает либо уклоняется от развода в ЗАГС (ст. 21 СК РФ). В Месягутово ЗАГС находится на ул. Игнатия Усова, 2 (телефон (34798) 3-13-81), иски о разводе принимают мировые судьи участков № 1 и № 2 (ул. Сафонова, 1А) и районный суд. Пошлина за иск о разводе — 5 000 ₽.
 ---
 ## Куда идти: ЗАГС или суд
