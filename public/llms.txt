@@ -2,56 +2,58 @@
 
 > Судпомощник — частная услуга по подготовке документов для судов и судебных приставов на Северо-Востоке Республики Башкортостан (Дуванский, Салаватский, Белокатайский, Мечетлинский, Кигинский районы). Работа онлайн. Не суд и не сотрудник суда; автор — самозанятый, не адвокат.
 
-Сайт содержит справочные данные о судах и мировых участках пяти районов (адреса и телефоны проверены по официальным сайтам судов), инструкции по судебным приказам, заочным решениям и обращениям к приставам, а также сервис подбора суда по району.
+Сайт содержит справочные данные о судах и мировых участках пяти районов, инструкции по судебным приказам, заочным решениям, обращениям к приставам, ЖКХ и семейным спорам, а также сервисы подбора суда и расчёта сроков.
 
 ## Услуги
 - [Отмена судебного приказа](https://sud-pomoshnik.ru/uslugi/otmena-sudebnogo-prikaza/): подготовка возражений и ходатайства о восстановлении срока
 - [Отмена заочного решения](https://sud-pomoshnik.ru/uslugi/otmena-zaochnogo-resheniya/): подготовка заявления об отмене
-- [Составление иска о разводе](https://sud-pomoshnik.ru/uslugi/isk-o-razvode/): исковое заявление о расторжении брака
-- [Заявление о банкротстве гражданина](https://sud-pomoshnik.ru/uslugi/bankrotstvo-grazhdanina/): подготовка заявления с приложениями
-- [Помощь с военкоматом](https://sud-pomoshnik.ru/uslugi/voenkomat/): документы, жалоба, административный иск
+- [Обращения к судебным приставам](https://sud-pomoshnik.ru/uslugi/obrashcheniya-k-pristavam/): жалобы, заявление о сохранении прожиточного минимума
+- [Составление иска о разводе](https://sud-pomoshnik.ru/uslugi/isk-o-razvode/)
+- [Заявление о банкротстве гражданина](https://sud-pomoshnik.ru/uslugi/bankrotstvo-grazhdanina/)
+- [Помощь с военкоматом](https://sud-pomoshnik.ru/uslugi/voenkomat/)
 - [Договор купли-продажи недвижимости](https://sud-pomoshnik.ru/uslugi/dkp-nedvizhimosti/)
 - [Продажа имущества несовершеннолетних, опека](https://sud-pomoshnik.ru/uslugi/sdelki-s-nesovershennoletnimi/)
-- [Военкоматы Северо-Востока Башкортостана](https://sud-pomoshnik.ru/voenkomaty/)
-- [Обращения к судебным приставам](https://sud-pomoshnik.ru/uslugi/obrashcheniya-k-pristavam/): жалобы, заявление о сохранении прожиточного минимума
 - [Цены и сроки](https://sud-pomoshnik.ru/ceny/)
 
-## Суды и районы
+## Суды, районы, справочники
 - [Суды Северо-Востока Башкортостана](https://sud-pomoshnik.ru/sudy/)
 - [Салаватский межрайонный суд (Малояз, Месягутово)](https://sud-pomoshnik.ru/sudy/salavatskij-mezhrajonnyj-sud/)
 - [Белокатайский межрайонный суд (Новобелокатай, Верхние Киги, Большеустьикинское)](https://sud-pomoshnik.ru/sudy/belokatajskij-mezhrajonnyj-sud/)
 - [Районы: куда обращаться](https://sud-pomoshnik.ru/rajony/)
-
-## Инструкции
-- [Судебный приказ](https://sud-pomoshnik.ru/stati/sudebnyj-prikaz/)
-- [Заочное решение](https://sud-pomoshnik.ru/stati/zaochnoe-reshenie/)
-- [Судебные приставы](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/)
-
-- [Банкротство граждан: справка](https://sud-pomoshnik.ru/stati/bankrotstvo/)
-
 - [Куда обращаться в Месягутово: суды, приставы, ЗАГС, военкомат](https://sud-pomoshnik.ru/rajony/duvanskij/kuda-obrashchatsya/)
-- [Как узнать о долгах у приставов](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/kak-uznat-o-dolgah/)
-- [Арест счёта приставами](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/arest-scheta/)
-- [Прожиточный минимум у приставов](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/prozhitochnyj-minimum/)
-- [Индексация долга банком после погашения кредита](https://sud-pomoshnik.ru/stati/dolgi/indeksaciya-posle-pogasheniya-kredita/)
-- [Лишние начисления за мусор (ТКО): как оспорить квитанцию](https://sud-pomoshnik.ru/stati/zhkh/tko-lishnie-nachisleniya/)
-- [Установление отцовства через суд: иск и ДНК-экспертиза](https://sud-pomoshnik.ru/stati/semya/ustanovlenie-otcovstva-cherez-sud/)
-- [Развод: ЗАГС или суд](https://sud-pomoshnik.ru/stati/razvod/zags-ili-sud/)
+- [Военкоматы Северо-Востока Башкортостана](https://sud-pomoshnik.ru/voenkomaty/)
 
+## Инструкции: судебный приказ и заочное решение
+- [Судебный приказ](https://sud-pomoshnik.ru/stati/sudebnyj-prikaz/)
 - [Судебный приказ по долгам ЖКХ](https://sud-pomoshnik.ru/stati/sudebnyj-prikaz/prikaz-po-zhkh/)
 - [Судебный приказ от банка или МФО](https://sud-pomoshnik.ru/stati/sudebnyj-prikaz/prikaz-bank-mfo/)
 - [Судебный приказ на чужой долг](https://sud-pomoshnik.ru/stati/sudebnyj-prikaz/prikaz-na-chuzhoj-dolg/)
+- [Заочное решение](https://sud-pomoshnik.ru/stati/zaochnoe-reshenie/)
+- [Заочное решение отменено: что дальше](https://sud-pomoshnik.ru/stati/zaochnoe-reshenie/otmeneno-chto-dalshe/)
+- [Апелляция на заочное решение](https://sud-pomoshnik.ru/stati/zaochnoe-reshenie/apellyaciya/)
+
+## Инструкции: приставы и долги
+- [Судебные приставы](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/)
+- [Как узнать о долгах у приставов](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/kak-uznat-o-dolgah/)
+- [Арест счёта приставами](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/arest-scheta/)
+- [Прожиточный минимум у приставов](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/prozhitochnyj-minimum/)
 - [Удержания из зарплаты и пенсии](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/uderzhaniya-iz-zarplaty-i-pensii/)
 - [Жалоба на судебного пристава](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/zhaloba-na-pristava/)
 - [Запрет на выезд за границу за долги](https://sud-pomoshnik.ru/stati/sudebnye-pristavy/zapret-na-vyezd/)
-- [Заочное решение отменено: что дальше](https://sud-pomoshnik.ru/stati/zaochnoe-reshenie/otmeneno-chto-dalshe/)
-- [Апелляция на заочное решение](https://sud-pomoshnik.ru/stati/zaochnoe-reshenie/apellyaciya/)
+- [Индексация долга банком после погашения кредита](https://sud-pomoshnik.ru/stati/dolgi/indeksaciya-posle-pogasheniya-kredita/)
+- [Коллекторы по старому долгу: что делать](https://sud-pomoshnik.ru/stati/dolgi/kollektory-staryj-dolg-vyezdnaya-proverka/)
+
+## Инструкции: ЖКХ, семья, банкротство
+- [Лишние начисления за мусор (ТКО): как оспорить квитанцию](https://sud-pomoshnik.ru/stati/zhkh/tko-lishnie-nachisleniya/)
+- [Развод: ЗАГС или суд](https://sud-pomoshnik.ru/stati/razvod/zags-ili-sud/)
+- [Установление отцовства через суд: иск и ДНК-экспертиза](https://sud-pomoshnik.ru/stati/semya/ustanovlenie-otcovstva-cherez-sud/)
+- [Банкротство граждан: справка](https://sud-pomoshnik.ru/stati/bankrotstvo/)
 
 ## Сервисы
 - [Калькулятор срока возражений](https://sud-pomoshnik.ru/kalkulyatory/srok-vozrazhenij/)
 - [Какой суд мне нужен](https://sud-pomoshnik.ru/kalkulyatory/kakoj-sud/)
 
-## Об авторе и контакты
+## Об авторе и документы
 - [Об авторе](https://sud-pomoshnik.ru/avtor/)
 - [Контакты](https://sud-pomoshnik.ru/kontakty/)
 - [Публичная оферта](https://sud-pomoshnik.ru/oferta/)

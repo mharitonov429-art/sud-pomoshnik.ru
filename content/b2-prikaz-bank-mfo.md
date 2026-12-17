@@ -7,7 +7,7 @@ type: article
 crumb: Приказ от банка или МФО
 lastmod: 2026-12-08
 checked: 2026-12-08
-related: /uslugi/otmena-sudebnogo-prikaza/, /stati/sudebnyj-prikaz/chto-delat-esli-prishel/, /stati/sudebnyj-prikaz/propustil-srok/, /stati/dolgi/indeksaciya-posle-pogasheniya-kredita/, /kalkulyatory/srok-vozrazhenij/
+related: /stati/dolgi/kollektory-staryj-dolg-vyezdnaya-proverka/, /uslugi/otmena-sudebnogo-prikaza/, /stati/sudebnyj-prikaz/chto-delat-esli-prishel/, /stati/sudebnyj-prikaz/propustil-srok/, /stati/dolgi/indeksaciya-posle-pogasheniya-kredita/, /kalkulyatory/srok-vozrazhenij/
 answer: Банк или микрофинансовая организация получает судебный приказ по заявлению без вызова должника, если требование основано на сделке в простой письменной форме и сумма не превышает 500 000 ₽ (ст. 121–122 ГПК РФ). Возражения подаются мировому судье в течение 10 рабочих дней со дня получения копии, причины не нужны. По краткосрочным микрозаймам общий лимит начислений — 100% суммы займа для договоров с 01.04.2026 и 130% для договоров 2023–2025 годов, поэтому расчёт стоит проверить.
 ---
 ## Как банки и МФО получают приказ
