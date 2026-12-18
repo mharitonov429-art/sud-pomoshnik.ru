@@ -7,7 +7,7 @@ type: service
 card: Договор на квартиру, дом или землю
 lastmod: 2026-11-19
 checked: 2026-11-19
-related: /uslugi/sdelki-s-nesovershennoletnimi/, /ceny/, /oferta/
+related: /stati/sdelki/kak-proverit-prodavca-osparivanie-pri-bankrotstve/, /uslugi/sdelki-s-nesovershennoletnimi/, /ceny/, /oferta/
 answer: Разработаю договор купли-продажи квартиры, дома или земельного участка под вашу сделку. Договор составляется письменно, а право собственности переходит к покупателю только после регистрации перехода права в Росреестре. Если продаётся доля или собственник несовершеннолетний, договор удостоверяет нотариус.
 ---
 ## Что входит в услугу

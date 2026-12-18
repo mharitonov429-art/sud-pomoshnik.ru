@@ -43,6 +43,10 @@ answer: Объясняю простыми словами, что делать, �
 - [Развод: ЗАГС или суд](/stati/razvod/zags-ili-sud/)
 - [Установление отцовства через суд: иск и ДНК-экспертиза](/stati/semya/ustanovlenie-otcovstva-cherez-sud/)
 
+## Сделки с имуществом
+
+- [Как проверить продавца: сделку оспорят при банкротстве](/stati/sdelki/kak-proverit-prodavca-osparivanie-pri-bankrotstve/)
+
 ## Банкротство граждан
 
 Справочные материалы без обещаний результата: [Банкротство граждан](/stati/bankrotstvo/).
